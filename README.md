@@ -2,7 +2,7 @@
 
 A **fully local** Retrieval-Augmented Generation (RAG) system that answers questions about famous people and places using Wikipedia data, local embeddings, and a local LLM. No external APIs, no cloud services — everything runs on your machine.
 
-**Demo Video:** `<insert Loom or unlisted YouTube link here>`
+**Demo Video:** `https://drive.google.com/file/d/1jyyEiUL5Nr5vPvq-bIPvyOvAEFl91Adi/view?usp=sharing`
 
 ---
 
